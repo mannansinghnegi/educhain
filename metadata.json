@@ -1,0 +1,7 @@
+{
+  "name": "EduChain: NFT Skill Verification",
+  "description": "A blockchain-inspired platform for issuing and verifying academic skill badges as NFTs. Features AI-powered badge generation and skill assessment.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
